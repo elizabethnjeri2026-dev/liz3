@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>HTML Tags</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<h1> HTML TAGS</h1>
+<h2><a></a> Tag</h2>
+<p>
+    a tag is used to create hyperlink that connects       or to another webpage or allow one to upload or download afile 
+    The a tag has href attribute that specifies the destination or where user will be taken upon clicking it
+    hyperlink can be a text or an image or avideo etc
+    the general sysntax of a tag <h5></h5>
+</p>
+<p>
+    <ahref ="destination">targetdestination </a>
+        task 
+        create a link that when clicked will take user to the HTML documentation on anchor tag
+        link name(target destination) should be HTML element
+        soln
+        <a href="html.com">HTML TAGS</a>
+    </ahref=https://www.html.com>
+</p>
+
+    <div>
+        <p>
+list is a sequence of items arranged in a particular order. It can be hoorizontal or vertical.
+html list organizes content into eiter ordered list, unoredered list or definition list to make informatn clear and easy to read. 
+        </p>
+        <p>
+            types of lists in html
+            odered lis,unordered list,definition lists
+            In ordered list sequence of items are labeled using numbers or letters like a,,c,d or roman numbers
+            syntax:
+            <ol>
+                <li>item1</li>
+                <li>item2</li>
+                create a   list of  five common html TAGS
+                solution
+                <li><a>tag</li>
+                <li>form tag</li>
+                <li>div tag</li>
+                <li>image tag</li>
+            </li>
+            </ol>
+            <ul type="disc">
+                unordered lists uses bullete form insted of numbering
+                task
+                list of my favourite html tag
+                <li><a>tag</li>
+                <li>form tag</li>
+                <li>div tag</li>
+                <li>image tag</li>
+            </ul>
+            definition liststerm followed by definition
+<dl>
+    <dt>name</dt>
+    <dd>definition</dd>
+    task
+              create a definatin name to describe internet application programming
+              solution
+              the definition lists
+              <dl>
+                <dt>
+                    Internet Application programming
+                </dt>
+                <dd>
+                    Describe Internet Application Programming
+                    It is the process of writing code to build web applications that work through the internet, such as:
+
+Websites
+
+Online systems
+
+Web services
+                </dd>
+                </dl>
+
+        </p>
+        <p>
+            forms
+
+            this inputs are processed by the business logic of he web app and may be stored in the database
+            task
+            create alist of all the components /paths of html forms(use defination list so that you can capture the path name and its purpose as wel as its attribute)
+            create a well design form to capture the folowing data set:
+            first&last Name
+            date of birth
+            gender which can only be male and female
+            opinion on the phrase 'ubuntu'
+            button to clear the entered data,to sumit & cancel
+        </p>
+    </div>
+
+
+</body>
+
+<footer>
+my fututre
+</footer>
+
+</html>
